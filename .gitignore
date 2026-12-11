@@ -34,3 +34,5 @@ JuliaLocalPreferences.toml
 # Results/video files
 *.mp4
 *.gif
+**/datafiles/
+*.nc
